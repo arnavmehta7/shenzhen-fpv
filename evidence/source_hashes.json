@@ -1,0 +1,15 @@
+{
+  "logs/approved.sha256": "28177628aab9e7ec48f55a0c0c8996657c1bb7efb0f0a0c8030c65a643daf1e7",
+  "logs/base_queue.log": "3d0058e9cbd0960f4c8a652939b2a4c86b15a780b48d4b6bf07e4329b1915038",
+  "logs/movie-0.log": "cd8b7fa8f311bb2a7b6adc2b3a814bf80273c9ebd3c544117745e7b449822b48",
+  "logs/movie-1.log": "99edae5256cbd0cf7b6eb5be5d3fc76ec774f17b939cc4281ac3a4892df584db",
+  "logs/movie-2.log": "744cb822cb53c054f92059d048822546a8feb59eb92d344032f860867c4ca0a6",
+  "logs/movie-3.log": "b4ae552df74e9212384afdeb23a7ffc179e7728a215c70c0352f95191707ea00",
+  "logs/movie_queue.log": "25ee61f223494b8f05c198b6cbc97d689788355d3e915585f774785a137fa504",
+  "logs/preview.sha256": "28177628aab9e7ec48f55a0c0c8996657c1bb7efb0f0a0c8030c65a643daf1e7",
+  "logs/test_queue.log": "124c6d653d3128025fcc3e34b2f2cfe6e12ab478d9e2f106ccdfe0433756b4bc",
+  "production/festival_gpu.py": "afa06cc11babfe06421e2839275dab028fe4b867a0cc1bfaa85f7b340e60fc9e",
+  "production/festival_queue.py": "3cdaaf1212524bae85e8e0f83ee6312f1935a3d02015eb6f54747264e80e1a7b",
+  "production/fireworks_clearance.py": "b8e7605a2449bcd0276e67e06f88962ec355fe1f9241dab7e03f233aeec7d5a4",
+  "local/Shenzhen_Night_Fireworks_QHD.blend": "0e1b5ac96166b5212c2a559eedac68d52414f1b0444b4a4c82e4b6739a3df2e5"
+}

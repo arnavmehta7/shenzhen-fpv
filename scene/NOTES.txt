@@ -1,0 +1,21 @@
+FUTIAN   /   深圳   •   Lantern sky
+35 s at 60 fps   •   2,100 frames   •   2560 × 1440
+
+Scrub to frame 557 for the road, 1361 for the Stock Exchange climb or
+2054 for the Civic Center. Numpad 0 toggles camera view. Orbit in solid
+mode to inspect the modeled city. The Flight carriage holds position.
+Its child camera holds the quaternion keys. The lens is animated too.
+The two embedded Python texts describe the initial path. Subsequent
+retiming, the new climb and the ending are in the full source repository.
+
+This portable edition has packed resources and Noto Sans SC signage.
+Enable GPU compute on supported hardware. The film used OptiX on Linux.
+Source, build stages, render logs and credits
+https://github.com/arnavmehta7/shenzhen-fpv
+
+Map data © OpenStreetMap contributors, ODbL 1.0
+https://www.openstreetmap.org/copyright
+Terrain produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and
+© Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS
+by the European Union and ESA, all rights reserved.
+Noto Sans SC subset under SIL OFL 1.1. See embedded font license.
