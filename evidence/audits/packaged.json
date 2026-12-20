@@ -1,0 +1,123 @@
+{
+  "blender": "5.3.1",
+  "scene": "Futian • Lantern sky",
+  "objects": 1507,
+  "mesh_datablocks": 385,
+  "stored_polygons": 1852428,
+  "collections": {
+    "Terrain": 5,
+    "Geographic Data": 1,
+    "Roads": 3,
+    "Road Markings": 2,
+    "Hero Buildings": 7,
+    "Secondary Buildings": 16,
+    "Background City": 265,
+    "Building Details": 31,
+    "Vegetation": 13,
+    "Street Furniture": 33,
+    "Vehicles": 412,
+    "Pedestrians": 120,
+    "Infrastructure": 3,
+    "Lighting": 578,
+    "Atmosphere": 1,
+    "Camera System": 2,
+    "Fireworks": 15
+  },
+  "render_engine": "CYCLES",
+  "camera_parent": "01 • Flight carriage",
+  "world_position_checks": 2100,
+  "max_position_error_m": 0.0,
+  "orientation_and_lens_sha256": "1a8aad6c3fe58bb69ce99e9bcc92e8c58edf3465cbe9c6ecd4fa2f117b125ccc",
+  "samples": {
+    "1": {
+      "xyz_m": [
+        -70.0021,
+        65.002,
+        5999.9922
+      ],
+      "lens_mm": 24.0
+    },
+    "347": {
+      "xyz_m": [
+        -406.0,
+        743.5364,
+        99.4716
+      ],
+      "lens_mm": 18.00384
+    },
+    "557": {
+      "xyz_m": [
+        -404.7594,
+        601.3658,
+        5.3723
+      ],
+      "lens_mm": 19.5
+    },
+    "908": {
+      "xyz_m": [
+        -428.1806,
+        372.0114,
+        4.4304
+      ],
+      "lens_mm": 18.0
+    },
+    "1361": {
+      "xyz_m": [
+        -632.6742,
+        439.9297,
+        123.7804
+      ],
+      "lens_mm": 21.83331
+    },
+    "1383": {
+      "xyz_m": [
+        -629.7216,
+        440.4777,
+        135.1388
+      ],
+      "lens_mm": 21.46667
+    },
+    "1941": {
+      "xyz_m": [
+        -128.3287,
+        1372.411,
+        234.0011
+      ],
+      "lens_mm": 22.7237
+    },
+    "2054": {
+      "xyz_m": [
+        -91.2433,
+        1350.4348,
+        156.0974
+      ],
+      "lens_mm": 23.51505
+    },
+    "2100": {
+      "xyz_m": [
+        -88.0,
+        1353.0,
+        153.0
+      ],
+      "lens_mm": 23.6
+    }
+  },
+  "packed_sha256": {
+    "AGY_Asphalt.jpg": "1780e4ba8ada46cfdd4ff151cc3ca87e4aa208a48cfa51b9257244bcd3a50385",
+    "facade0.png": "549af900d144648101cdb73c091fa8cb75ba35b1b3b376ba7387d54e0f94ff90",
+    "facade1.png": "ffe381a677e391656fed3222149384f485b83385f1ab8f9a4849eb689308c07b",
+    "facade2.png": "6eab6b35eb2d80932006032bf817dfac2ea7fe286f54568f3a27d8d83a0efdbd",
+    "facade3.png": "672dfde5f200bb9575676e6a9bb907b9b510ad271db69bcbbc33e5340103473d",
+    "Occupancy_0.png": "df97723363f6f9db7ade6df4cc724eedbf7a923c8b624fefe6bdc1b0dd7a2feb",
+    "Occupancy_1.png": "d98390a16d958e612b2b2b0a2821f6f67b09f1412df9a82e007265ffb09fc7a7",
+    "Occupancy_2.png": "16f3346e4e552535a98fb84c2f62e2a18a6f5ed6534870aa620b667ae5f3e583",
+    "Occupancy_3.png": "ce15583a19c857862c4c33a8d5d9b024ac0ca495eee00584a6d393b215e642fd",
+    "Occupancy_4.png": "4bbfd9761a18c18d70e5a8912693edade3e0988d361cc3dc8f542e4f41cad033",
+    "Occupancy_5.png": "71d977a6d54a1b832e43cfc840e763f3beec44e4f62d2f6a160d074f825d1713",
+    "Terrace_16.exr": "11b9a30f507c20b77b847229bd92680ef8005d8ba6dd65df61134edf728abfe5",
+    "Upper_16.exr": "d2e6b941efce7b4c10b1851ad86e6a1dd438fc9cd93b327320b2c4badd19c5e1",
+    "Yitian_16.exr": "e1ea306ea4999b5518bb06f455aed8cffa13ea470d58c4af1a168d156326d6b3",
+    "Futian_After_Dark.wav": "5c9667c0ad67d23b0c22e142b8e9f24d234b0a2d6b987dbee60e8bb9c6ea383c",
+    "Signs.ttf": "a1ee55bbceb5b9e4a0db2e88e862c5b775c291e62577945f3fe1ed579c691cac"
+  }
+}
